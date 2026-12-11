@@ -67,5 +67,7 @@ Conclusion
 This project demonstrates how Linear Regression can be applied to sales prediction using Quantity and Discount as input features. The model's performance is assessed using Mean Absolute Error and R² Score.
 
 Author
+A.Thangarathi
+II - BCA - A
+Kamaraj college
 
-Add your name here.
